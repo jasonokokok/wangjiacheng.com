@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jiacheng Wang｜独立 App 开发者</title>
+    <meta name="description" content="Jiacheng Wang 的个人网站。工作之外独立做 App，目前有两款作品上架 App Store：海缸助手、人生行动指南。">
+    <meta name="theme-color" content="#DDE6FF">
+    <link rel="canonical" href="https://wangjiacheng.com/">
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/noto-serif-sc-headings.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:site_name" content="Jiacheng Wang">
+    <meta property="og:title" content="Jiacheng Wang｜一缸海水，一件件想做的事">
+    <meta property="og:description" content="工作之外独立做 App。两款作品已在 App Store 上架：海缸助手、人生行动指南。">
+    <meta property="og:url" content="https://wangjiacheng.com/">
+    <meta property="og:image" content="https://wangjiacheng.com/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jiacheng Wang 的个人网站：一缸海水，一件件想做的事。两款 App：海缸助手与人生行动指南。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jiacheng Wang｜一缸海水，一件件想做的事">
+    <meta name="twitter:description" content="工作之外独立做 App。两款作品已在 App Store 上架：海缸助手、人生行动指南。">
+    <meta name="twitter:image" content="https://wangjiacheng.com/assets/og-image.png">
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://wangjiacheng.com/#website",
+            "url": "https://wangjiacheng.com/",
+            "name": "Jiacheng Wang",
+            "inLanguage": "zh-CN"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://wangjiacheng.com/#person",
+            "name": "Jiacheng Wang",
+            "alternateName": "Andy",
+            "url": "https://wangjiacheng.com/",
+            "email": "mailto:hi@wangjiacheng.com",
+            "sameAs": ["https://github.com/jasonokokok"],
+            "homeLocation": {
+              "@type": "Place",
+              "name": "绍兴"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "海缸助手",
+            "operatingSystem": "iOS 17.0 或更高版本，iPadOS 17.0 或更高版本",
+            "applicationCategory": "UtilitiesApplication",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "CNY"
+            },
+            "downloadUrl": "https://apps.apple.com/cn/app/id6837991657",
+            "creator": { "@id": "https://wangjiacheng.com/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "人生行动指南",
+            "operatingSystem": "iOS 17.0 或更高版本，iPadOS 17.0 或更高版本",
+            "applicationCategory": "LifestyleApplication",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "CNY"
+            },
+            "url": "https://lifeactionguide.com/",
+            "downloadUrl": "https://apps.apple.com/cn/app/id6831459414",
+            "creator": { "@id": "https://wangjiacheng.com/#person" }
+          }
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="#top" aria-label="Jiacheng Wang，回到首页">
+          Jiacheng Wang<span aria-hidden="true">.</span>
+        </a>
+        <nav class="nav__links" aria-label="主导航">
+          <a href="#apps">App</a>
+          <a href="#about">关于</a>
+          <a href="#contact">联系</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="hero__hello"><span aria-hidden="true"></span>嗨，我是 Jiacheng</p>
+            <h1 id="hero-title">一缸海水，<br>一件件想做的事。</h1>
+            <p class="hero__lede">工作之外，我独立做 App。现在有两款作品已经上架 App Store：一款帮你照顾好一缸海水，一款陪你把想做的事慢慢变成日常。</p>
+            <div class="hero__actions">
+              <a class="btn btn--ink" href="#apps">
+                看看我的 App
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3.5v13M4.8 11.2 10 16.5l5.2-5.3"/></svg>
+              </a>
+              <a class="text-link" href="mailto:hi@wangjiacheng.com">写信给我</a>
+            </div>
+            <p class="hero__meta">两款作品均免费下载，支持 iPhone 与 iPad</p>
+          </div>
+
+          <div class="hero__showcase" role="group" aria-label="两款 App">
+            <a class="hero-card hero-card--reef" href="#reef">
+              <img src="assets/apps/reef/icon.webp" width="512" height="512" alt="" fetchpriority="high">
+              <span class="hero-card__text">
+                <strong>海缸助手</strong>
+                <small>水质 · 养护 · 记录</small>
+              </span>
+            </a>
+            <a class="hero-card hero-card--guide" href="#guide">
+              <img src="assets/apps/guide/icon.webp" width="512" height="512" alt="" fetchpriority="high">
+              <span class="hero-card__text">
+                <strong>人生行动指南</strong>
+                <small>把建议变成行动</small>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="apps" id="apps" aria-labelledby="apps-title">
+        <div class="container">
+          <header class="section-head">
+            <div>
+              <p class="section-label">作品</p>
+              <h2 id="apps-title">两款，都在 App Store。</h2>
+            </div>
+            <p class="section-head__note">都是免费下载，也都支持 iPhone 和 iPad。</p>
+          </header>
+
+          <article class="app app--reef" id="reef" aria-labelledby="reef-title">
+            <div class="app__copy">
+              <div class="app__brand">
+                <img class="app__icon" src="assets/apps/reef/icon.webp" width="512" height="512" alt="" loading="lazy">
+                <h3 id="reef-title">海缸助手</h3>
+              </div>
+              <p class="app__pitch">把一缸海水，<br>记得明明白白。</p>
+              <p class="app__desc">记下每次测水、换水和滴定，让水质变化和养护记录可以对照查看。</p>
+              <ul class="app__features">
+                <li>记录温度、盐度、KH、pH 等水质读数，查看趋势。</li>
+                <li>管理多个鱼缸，整理照片、尺寸、设备和鱼类档案。</li>
+                <li>记录换水、清洗与添加，设置复测和养护提醒。</li>
+                <li>按试剂规格与纯度，换算储备液浓度或称量。</li>
+              </ul>
+              <div class="app__actions">
+                <a class="btn btn--ocean" href="https://apps.apple.com/cn/app/id6837991657" target="_blank" rel="noopener noreferrer">
+                  在 App Store 查看
+                  <svg class="icon-external" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 14.5 14.5 5.5M7.5 5.5h7v7"/></svg>
+                  <span class="visually-hidden">（在新窗口打开）</span>
+                </a>
+                <span class="app__note">免费 · iOS 17+</span>
+              </div>
+            </div>
+
+            <div class="app__visual">
+              <p class="screens__hint">左右滑动，看两张界面</p>
+              <div class="screens">
+                <figure class="shot shot--lead">
+                  <img src="assets/apps/reef/screen-1.webp" width="720" height="1565" alt="海缸助手首页截图：显示客厅珊瑚缸，以及水温、盐度等最新读数" loading="lazy" decoding="async">
+                  <figcaption>首页 · 今天的鱼缸状态</figcaption>
+                </figure>
+                <figure class="shot">
+                  <img src="assets/apps/reef/screen-2.webp" width="720" height="1565" alt="海缸助手水质页截图：显示 KH 30 天趋势图、目标范围与换水记录" loading="lazy" decoding="async">
+                  <figcaption>水质 · 趋势与复测</figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <article class="app app--guide" id="guide" aria-labelledby="guide-title">
+            <div class="app__copy">
+              <div class="app__brand">
+                <img class="app__icon" src="assets/apps/guide/icon.webp" width="512" height="512" alt="" loading="lazy">
+                <h3 id="guide-title">人生行动指南</h3>
+              </div>
+              <p class="app__pitch">把值得的建议，<br>变成今天的一小步。</p>
+              <p class="app__desc">从一条有依据的建议开始，结合自己的情况整理清单，把想做的事一步步落到实处。</p>
+              <ul class="app__features">
+                <li>今日建议：看清收益、成本与证据来源，再决定采纳、跳过或收藏。</li>
+                <li>专属清单：按自己的情况与自测结果整理，不必一次做到全部。</li>
+                <li>关键时刻：分阶段查看步骤和参考资料，记录进展。</li>
+                <li>足迹与提醒：回顾连续行动，把重要的事交给本地提醒。</li>
+              </ul>
+              <div class="app__actions">
+                <a class="btn btn--plum" href="https://apps.apple.com/cn/app/id6831459414" target="_blank" rel="noopener noreferrer">
+                  在 App Store 查看
+                  <svg class="icon-external" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 14.5 14.5 5.5M7.5 5.5h7v7"/></svg>
+                  <span class="visually-hidden">（在新窗口打开）</span>
+                </a>
+                <a class="text-link text-link--plum" href="https://lifeactionguide.com/" target="_blank" rel="noopener noreferrer">
+                  访问官网
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 14.5 14.5 5.5M7.5 5.5h7v7"/></svg>
+                </a>
+                <span class="app__note">免费 · iOS 17+</span>
+              </div>
+            </div>
+
+            <div class="app__visual">
+              <p class="screens__hint">左右滑动，看两张界面</p>
+              <div class="screens">
+                <figure class="shot shot--lead">
+                  <img src="assets/apps/guide/screen-1.webp" width="720" height="1564" alt="人生行动指南今日页截图：显示每天步行 7000–8000 步的建议，以及采纳、跳过和收藏操作" loading="lazy" decoding="async">
+                  <figcaption>今日 · 从一小步开始</figcaption>
+                </figure>
+                <figure class="shot">
+                  <img src="assets/apps/guide/screen-2.webp" width="720" height="1564" alt="人生行动指南行动页截图：显示专属清单、采纳进度和关键时刻入口" loading="lazy" decoding="async">
+                  <figcaption>行动 · 我的清单</figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="container about__grid">
+          <div>
+            <p class="section-label">关于我</p>
+            <h2 id="about-title">工作之外，做点<br>自己也在用的东西。</h2>
+          </div>
+          <div class="about__text">
+            <p class="about__lead">我是 Jiacheng，住在绍兴。工作之外独立做 App，喜欢把具体的小麻烦，慢慢做成顺手的小工具。</p>
+            <p>养了一缸海水，也在意怎样把日子过得好一点。这两款 App，恰好是这两件事的延伸。</p>
+            <a class="text-link" href="https://github.com/jasonokokok" target="_blank" rel="noopener noreferrer">
+              在 GitHub 看看
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 14.5 14.5 5.5M7.5 5.5h7v7"/></svg>
+              <span class="visually-hidden">（在新窗口打开）</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="container contact__grid">
+          <div>
+            <p class="section-label">联系</p>
+            <h2 id="contact-title">有想法，<br>来聊聊。</h2>
+          </div>
+          <div class="contact__body">
+            <p>想聊 App、海缸，或者只是打个招呼，都欢迎写信给我。</p>
+            <a class="contact__email" href="mailto:hi@wangjiacheng.com">
+              hi@wangjiacheng.com
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8.5 6H18v9.5"/></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p>© 2026 Jiacheng Wang</p>
+        <div class="site-footer__links">
+          <a href="https://github.com/jasonokokok" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（在新窗口打开）</span></a>
+          <a href="mailto:hi@wangjiacheng.com">邮件</a>
+          <a href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

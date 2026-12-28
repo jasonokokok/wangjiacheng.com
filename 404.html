@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#DDE6FF">
+    <title>找不到页面｜Jiacheng Wang</title>
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+    <style>
+      .not-found {
+        display: grid;
+        min-height: 100svh;
+        place-items: center;
+        padding: 40px 0;
+        background: var(--periwinkle);
+      }
+
+      .not-found__inner {
+        position: relative;
+        text-align: left;
+      }
+
+      .not-found .brand {
+        margin-bottom: 64px;
+      }
+
+      .not-found h1 {
+        max-width: 12em;
+        margin: 0 0 20px;
+        font-family: var(--font-serif);
+        font-size: clamp(2rem, 5vw, 3.8rem);
+        font-weight: 600;
+        line-height: 1.25;
+        letter-spacing: -0.03em;
+      }
+
+      .not-found p {
+        max-width: 30em;
+        margin: 0 0 30px;
+        color: #33425f;
+        font-size: 1.05rem;
+        line-height: 1.85;
+      }
+
+      .not-found .not-found__code {
+        margin: 0 0 12px;
+        color: var(--coral);
+        font-family: var(--font-display);
+        font-size: clamp(4rem, 13vw, 8rem);
+        font-weight: 700;
+        line-height: 0.95;
+        letter-spacing: -0.06em;
+      }
+    </style>
+  </head>
+  <body class="not-found">
+    <main class="container not-found__inner">
+      <a class="brand" href="/">Jiacheng Wang<span aria-hidden="true">.</span></a>
+      <p class="not-found__code" aria-hidden="true">404</p>
+      <h1>这一页，还没做。</h1>
+      <p>不过我的两款 App 已经上架了。回首页看看吧。</p>
+      <a class="btn btn--ink" href="/">
+        回到首页
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 10h13M11.2 4.8 16.5 10l-5.3 5.2"/></svg>
+      </a>
+    </main>
+  </body>
+</html>
