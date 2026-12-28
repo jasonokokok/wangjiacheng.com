@@ -33,3 +33,11 @@ python3 -m http.server 4173
 ## 发布
 
 把修改提交并推送到 `main`，GitHub Pages 会自动更新；`CNAME` 保持为 `wangjiacheng.com`。
+
+## 域名
+
+- 线上地址：<https://wangjiacheng.com/>
+- GitHub 仓库：<https://github.com/jasonokokok/wangjiacheng.com>
+- 阿里云 DNS 里的 `wangjiacheng.com` 与 `www.wangjiacheng.com` 都通过 CNAME 指向 `jasonokokok.github.io`；`www` 由 GitHub Pages 301 跳转到主域名。
+- `_github-pages-challenge-jasonokokok.wangjiacheng.com` 的 TXT 记录用于保留域名所有权验证，请不要删除。
+- 仓库 Pages 设置中已绑定自定义域名并启用 HTTPS。
